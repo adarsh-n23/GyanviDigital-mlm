@@ -1,0 +1,11 @@
+
+# Gyanvi Digital - Robots.txt
+
+User-agent: *
+Allow: /
+
+# Allow City Landing Pages
+Allow: /cities/
+
+# Sitemap Location
+Sitemap: https://gyanvidigital.com/sitemap.xml
