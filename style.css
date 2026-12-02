@@ -2544,6 +2544,415 @@ body:not(.home-page) .footer p {
     box-shadow: 0 23px 42px rgba(0, 0, 0, 0.38), 0 0 28px rgba(53, 145, 255, 0.16);
 }
 
+/* Blue-violet blockchain palette */
+:root {
+    --chain-black: #05050d;
+    --chain-surface: #0b0b17;
+    --chain-blue: #58aaff;
+    --chain-violet: #a47aff;
+    --chain-border: rgba(142, 133, 255, 0.22);
+}
+
+body {
+    background:
+        radial-gradient(ellipse at 78% 0%, rgba(91, 48, 167, 0.2), transparent 34%),
+        radial-gradient(ellipse at 8% 18%, rgba(25, 100, 196, 0.12), transparent 32%),
+        var(--chain-black);
+    color: #eef0ff;
+}
+
+.home-page {
+    --home-ink: #f0efff;
+    --home-muted: #b0b1ca;
+    --home-blue: var(--chain-blue);
+    --home-lime: var(--chain-violet);
+    --home-border: var(--chain-border);
+    background:
+        radial-gradient(ellipse at 80% 6%, rgba(99, 55, 183, 0.2), transparent 33%),
+        radial-gradient(ellipse at 12% 30%, rgba(36, 104, 190, 0.11), transparent 32%),
+        var(--chain-black);
+}
+
+.home-header,
+body:not(.home-page) .header {
+    border-bottom-color: rgba(151, 129, 255, 0.19);
+    background: rgba(5, 5, 13, 0.9);
+    box-shadow: 0 12px 38px rgba(0, 0, 0, 0.36), 0 1px rgba(107, 89, 198, 0.12);
+}
+
+.home-nav-links a[aria-current="page"]:not(.home-nav-cta),
+.home-nav-links a:hover,
+body:not(.home-page) .navbar a:hover {
+    color: #b393ff;
+}
+
+.home-page .home-nav-links a:not(.home-nav-cta)::after {
+    background: linear-gradient(90deg, var(--chain-blue), var(--chain-violet));
+}
+
+.home-nav-links .home-nav-cta {
+    background: linear-gradient(125deg, #176bc2, #6d3ac5 58%, #9a62f4);
+    box-shadow: 0 10px 28px rgba(104, 66, 207, 0.28), inset 0 1px rgba(255, 255, 255, 0.18);
+}
+
+.home-nav-links .home-nav-cta:hover {
+    background: linear-gradient(125deg, #2788ea, #8250e0 58%, #b17cff);
+}
+
+.home-hero,
+.home-page-hero,
+body:not(.home-page) .hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 77% 30%, rgba(113, 64, 203, 0.34), transparent 34%),
+        radial-gradient(ellipse at 13% 88%, rgba(32, 117, 211, 0.23), transparent 35%),
+        linear-gradient(132deg, #05050d 0%, #0b1021 48%, #17102b 100%);
+}
+
+.home-hero::before {
+    background-image:
+        linear-gradient(rgba(111, 143, 226, 0.075) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(151, 113, 240, 0.07) 1px, transparent 1px);
+    background-size: 46px 46px;
+}
+
+.home-page-hero::after,
+body:not(.home-page) .hero::after {
+    position: absolute;
+    top: -155px;
+    right: -85px;
+    width: 390px;
+    height: 390px;
+    border: 1px solid rgba(157, 121, 255, 0.27);
+    border-radius: 50%;
+    box-shadow:
+        0 0 70px rgba(106, 65, 203, 0.13),
+        0 0 0 34px rgba(94, 112, 220, 0.035),
+        0 0 0 78px rgba(151, 102, 236, 0.04),
+        0 0 0 126px rgba(63, 117, 210, 0.025);
+    content: "";
+    pointer-events: none;
+}
+
+.home-hero-glow-one {
+    background: rgba(59, 144, 255, 0.3);
+}
+
+.home-hero-glow-two {
+    background: rgba(146, 78, 244, 0.23);
+}
+
+.home-eyebrow-dot,
+.home-hero h1 span,
+.home-page-hero h1 span,
+body:not(.home-page) .hero h1 span,
+body:not(.home-page) .tagline {
+    background: linear-gradient(100deg, #68bcff, #ac7cff 78%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+}
+
+.home-eyebrow-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #57b7ff, #a875ff);
+    box-shadow: 0 0 18px rgba(139, 102, 255, 0.68);
+}
+
+.home-button-primary,
+body:not(.home-page) .primary-btn {
+    border: 1px solid rgba(182, 152, 255, 0.55);
+    background: linear-gradient(120deg, #1976d2, #663cc3 56%, #925ae6);
+    box-shadow: 0 10px 28px rgba(64, 101, 217, 0.26), 0 0 26px rgba(132, 75, 226, 0.2), inset 0 1px rgba(255, 255, 255, 0.18);
+    color: #fff;
+}
+
+.home-button-primary:hover,
+body:not(.home-page) .primary-btn:hover {
+    background: linear-gradient(120deg, #3299f4, #8055e5 56%, #b27bff);
+    box-shadow: 0 16px 36px rgba(62, 112, 227, 0.3), 0 0 32px rgba(153, 94, 255, 0.28), inset 0 1px rgba(255, 255, 255, 0.22);
+}
+
+.home-button-quiet {
+    border-color: rgba(151, 142, 224, 0.34);
+    background: rgba(12, 12, 28, 0.58);
+}
+
+.home-visual-center {
+    border-color: rgba(111, 173, 255, 0.42);
+    background: linear-gradient(145deg, rgba(21, 64, 119, 0.95), rgba(50, 29, 94, 0.96));
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.52), 0 0 48px rgba(109, 84, 235, 0.24), inset 0 1px rgba(255, 255, 255, 0.2);
+}
+
+.home-orbit {
+    border-color: rgba(93, 177, 255, 0.3);
+    box-shadow: 0 0 34px rgba(71, 139, 238, 0.12);
+}
+
+.home-orbit-inner {
+    border-color: rgba(167, 122, 255, 0.4);
+}
+
+.home-network-card {
+    border-color: rgba(145, 132, 238, 0.3);
+    background: linear-gradient(145deg, rgba(15, 25, 49, 0.94), rgba(34, 20, 58, 0.92));
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42), inset 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.home-network-icon,
+.home-network-icon-green,
+.home-network-icon-purple {
+    border-color: rgba(127, 170, 255, 0.27);
+    background: linear-gradient(145deg, rgba(44, 128, 214, 0.3), rgba(117, 68, 199, 0.35));
+    color: #c9b5ff;
+}
+
+.home-intro,
+.home-services,
+.home-opportunity-details,
+.home-overview,
+.home-process,
+.home-page .home-cities {
+    background:
+        radial-gradient(ellipse at 12% 4%, rgba(34, 111, 196, 0.12), transparent 35%),
+        radial-gradient(ellipse at 91% 24%, rgba(116, 61, 190, 0.15), transparent 38%),
+        linear-gradient(145deg, #080811, #0b0b17 58%, #100c1e);
+}
+
+.home-section-kicker,
+.home-section-heading .home-section-kicker {
+    color: #9c8bff;
+}
+
+.home-intro h2 span {
+    color: #a987ff;
+}
+
+.home-overview-card,
+.home-process-card,
+.home-service-card,
+.home-page .home-city-grid .city-card {
+    border-color: rgba(124, 136, 226, 0.22);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(90, 72, 179, 0.18), transparent 43%),
+        linear-gradient(145deg, rgba(16, 20, 38, 0.97), rgba(15, 10, 28, 0.98));
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.32), inset 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.home-overview-card:hover,
+.home-process-card:hover,
+.home-service-card:hover,
+.home-page .home-city-grid .city-card:hover,
+.home-page .home-city-grid .city-card:focus-visible {
+    border-color: rgba(161, 125, 255, 0.72);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(72, 142, 239, 0.2), transparent 44%),
+        linear-gradient(145deg, #17162e, #1d1032);
+    box-shadow: 0 25px 52px rgba(0, 0, 0, 0.48), 0 0 32px rgba(130, 80, 227, 0.23);
+}
+
+.home-overview-link,
+.home-text-link,
+.home-service-card a,
+.home-page .home-city-grid .city-card span {
+    color: #9fc2ff;
+}
+
+.home-process-symbol,
+.home-service-icon,
+.home-process-symbol-green,
+.home-service-icon-green,
+.home-process-symbol-purple,
+.home-service-icon-purple,
+.home-service-icon-orange,
+.home-service-icon-blue {
+    border-color: rgba(144, 132, 255, 0.28);
+    background: linear-gradient(145deg, rgba(35, 115, 193, 0.26), rgba(103, 58, 166, 0.3));
+    color: #c3a9ff;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.09), 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.home-contact-section,
+.home-contact-panel,
+.home-contact-left {
+    background:
+        radial-gradient(ellipse at 86% 20%, rgba(112, 65, 196, 0.3), transparent 42%),
+        linear-gradient(125deg, #080a16, #13102a 70%, #101a33);
+}
+
+.home-home-contact,
+.home-footer {
+    border-color: rgba(137, 119, 224, 0.2);
+    background:
+        radial-gradient(ellipse at 76% 18%, rgba(99, 55, 171, 0.22), transparent 38%),
+        linear-gradient(120deg, #07070f, #101026 62%, #0c1525);
+}
+
+.home-office,
+.home-contact-item,
+.home-contact-note {
+    border-color: rgba(145, 132, 238, 0.24);
+}
+
+.home-footer-links a:hover,
+.home-page .home-footer-links a:hover {
+    color: #b697ff;
+}
+
+.home-page .home-nav-links a:focus-visible,
+.home-page .home-footer-links a:focus-visible,
+.home-page .home-logo:focus-visible,
+.home-page .home-button:focus-visible,
+.home-page .home-overview-card:focus-visible,
+.home-page .home-contact-item:focus-visible,
+.home-page .home-service-card a:focus-visible,
+.home-page .home-process-card:focus-visible,
+.home-page .city-card:focus-visible,
+body:not(.home-page) a:focus-visible {
+    outline-color: #b48cff;
+}
+
+body:not(.home-page) {
+    background:
+        radial-gradient(ellipse at 82% -8%, rgba(91, 48, 167, 0.2), transparent 36%),
+        radial-gradient(ellipse at 4% 28%, rgba(25, 100, 196, 0.12), transparent 34%),
+        #05050d;
+    color: #eef0ff;
+}
+
+body:not(.home-page) .logo {
+    color: #9ec9ff;
+}
+
+body:not(.home-page) .hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+body:not(.home-page) .tagline {
+    display: inline-block;
+    font-weight: 800;
+}
+
+body:not(.home-page) .services,
+body:not(.home-page) .cities-section,
+.city-mlm-section {
+    background:
+        radial-gradient(ellipse at 9% 5%, rgba(33, 100, 181, 0.15), transparent 34%),
+        radial-gradient(ellipse at 94% 16%, rgba(110, 56, 184, 0.17), transparent 38%),
+        linear-gradient(145deg, #080811, #0b0b17 62%, #100c1c);
+}
+
+body:not(.home-page) .section-heading span {
+    color: #a995ff;
+}
+
+body:not(.home-page) .section-heading h2 {
+    color: #f0efff;
+}
+
+body:not(.home-page) .section-heading p {
+    color: #b3b4ce;
+}
+
+body:not(.home-page) .service-card,
+.city-mlm-grid .service-card {
+    border-color: rgba(125, 135, 223, 0.23);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(77, 95, 190, 0.2), transparent 47%),
+        linear-gradient(145deg, #101529, #151023);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.34), inset 0 1px rgba(255, 255, 255, 0.06);
+}
+
+body:not(.home-page) .service-card h3 {
+    color: #a9c9ff;
+}
+
+body:not(.home-page) .service-card p {
+    color: #c0c1d8;
+}
+
+body:not(.home-page) .service-card:hover {
+    border-color: rgba(164, 122, 255, 0.68);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(59, 140, 226, 0.22), transparent 46%),
+        linear-gradient(145deg, #151a34, #211334);
+    box-shadow: 0 25px 48px rgba(0, 0, 0, 0.48), 0 0 30px rgba(127, 79, 213, 0.23);
+}
+
+.city-mlm-context {
+    border-color: rgba(138, 129, 229, 0.28);
+    border-left-color: #9e74ff;
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(52, 126, 221, 0.17), transparent 45%),
+        linear-gradient(145deg, #11172c, #1a102a);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38), inset 0 1px rgba(255, 255, 255, 0.07);
+}
+
+.city-mlm-context h3 {
+    color: #efedff;
+}
+
+.city-mlm-context p,
+.city-mlm-disclosure > p {
+    color: #c0c2dc;
+}
+
+.city-mlm-disclosure {
+    border-color: rgba(143, 124, 234, 0.3);
+    background:
+        radial-gradient(ellipse at 90% 0%, rgba(92, 63, 165, 0.2), transparent 48%),
+        linear-gradient(135deg, #101427, #191129);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.32), inset 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.city-mlm-contact-link {
+    color: #a8c9ff;
+}
+
+body:not(.home-page) .contact {
+    background:
+        radial-gradient(ellipse at 76% 12%, rgba(117, 63, 196, 0.27), transparent 42%),
+        linear-gradient(125deg, #070810, #11162a 58%, #1b102b);
+}
+
+body:not(.home-page) .footer {
+    border-top-color: rgba(137, 119, 224, 0.2);
+    background: #05050d;
+}
+
+body:not(.home-page) .footer h3 {
+    color: #b69aff;
+}
+
+@media (min-width: 651px) and (max-width: 760px) {
+    .home-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px 0;
+    }
+
+    .home-nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .home-page .home-overview-card:hover,
+    .home-page .home-process-card:hover,
+    .home-page .home-service-card:hover,
+    body:not(.home-page) .service-card:hover {
+        transform: perspective(900px) translateY(-9px) rotateX(2deg) rotateY(-1deg);
+    }
+}
+
 .home-page .home-nav-links a:not(.home-nav-cta) {
     position: relative;
     display: inline-flex;
@@ -2973,4 +3382,403 @@ body:not(.home-page) .service-card {
         radial-gradient(circle at 100% 0%, rgba(53, 142, 255, 0.28), transparent 44%),
         linear-gradient(145deg, #192e50, #101d37);
     box-shadow: 0 23px 42px rgba(0, 0, 0, 0.38), 0 0 28px rgba(53, 145, 255, 0.16);
+}
+
+/* Emerald, champagne, and charcoal palette */
+:root {
+    --brand-emerald: #36d18a;
+    --brand-emerald-deep: #08734a;
+    --brand-gold: #f0c879;
+    --brand-ink: #07100d;
+    --brand-surface: #101b16;
+    --brand-border: rgba(183, 205, 155, 0.2);
+}
+
+body,
+body:not(.home-page) {
+    background:
+        radial-gradient(ellipse at 82% -8%, rgba(28, 113, 72, 0.22), transparent 37%),
+        radial-gradient(ellipse at 6% 34%, rgba(195, 146, 61, 0.08), transparent 33%),
+        var(--brand-ink);
+    color: #f1f3eb;
+}
+
+.home-page {
+    --home-ink: #f1f3eb;
+    --home-muted: #b7c2b9;
+    --home-blue: var(--brand-emerald);
+    --home-lime: var(--brand-gold);
+    --home-border: var(--brand-border);
+    background:
+        radial-gradient(ellipse at 83% 5%, rgba(29, 119, 76, 0.24), transparent 36%),
+        radial-gradient(ellipse at 10% 34%, rgba(197, 149, 67, 0.08), transparent 32%),
+        var(--brand-ink);
+}
+
+.home-header,
+body:not(.home-page) .header {
+    border-bottom-color: rgba(210, 178, 112, 0.2);
+    background: rgba(6, 14, 10, 0.94);
+    box-shadow: 0 12px 38px rgba(0, 0, 0, 0.38), 0 1px rgba(73, 147, 101, 0.12);
+}
+
+.home-page .home-logo,
+.home-page .home-footer-logo,
+body:not(.home-page) .logo {
+    color: #f4d893;
+}
+
+.home-nav-links a[aria-current="page"]:not(.home-nav-cta),
+.home-nav-links a:hover,
+body:not(.home-page) .navbar a:hover {
+    color: var(--brand-gold);
+}
+
+.home-page .home-nav-links a:not(.home-nav-cta)::after {
+    background: linear-gradient(90deg, var(--brand-emerald), var(--brand-gold));
+}
+
+.home-nav-links .home-nav-cta {
+    border: 1px solid rgba(240, 200, 121, 0.48);
+    background: linear-gradient(125deg, #075e3d, #0d8c59 62%, #b17e35);
+    box-shadow: 0 10px 28px rgba(8, 92, 59, 0.28), 0 0 20px rgba(221, 175, 91, 0.1), inset 0 1px rgba(255, 255, 255, 0.16);
+}
+
+.home-nav-links .home-nav-cta:hover {
+    background: linear-gradient(125deg, #08784e, #16a86d 62%, #d29d4b);
+}
+
+.home-hero,
+.home-page-hero,
+body:not(.home-page) .hero {
+    background:
+        radial-gradient(ellipse at 80% 28%, rgba(26, 129, 79, 0.32), transparent 36%),
+        radial-gradient(ellipse at 12% 90%, rgba(205, 156, 73, 0.14), transparent 36%),
+        linear-gradient(132deg, #07100d 0%, #0b1912 50%, #172116 100%);
+}
+
+.home-hero::before {
+    background-image:
+        linear-gradient(rgba(185, 207, 165, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(233, 193, 113, 0.045) 1px, transparent 1px);
+}
+
+.home-page-hero::after,
+body:not(.home-page) .hero::after {
+    border-color: rgba(239, 199, 119, 0.24);
+    box-shadow:
+        0 0 70px rgba(34, 157, 97, 0.14),
+        0 0 0 34px rgba(239, 199, 119, 0.035),
+        0 0 0 78px rgba(72, 154, 102, 0.04),
+        0 0 0 126px rgba(239, 199, 119, 0.025);
+}
+
+.home-hero-glow-one {
+    background: rgba(30, 190, 117, 0.25);
+}
+
+.home-hero-glow-two {
+    background: rgba(225, 175, 81, 0.19);
+}
+
+.home-eyebrow-dot {
+    background: linear-gradient(135deg, #42e39a, #f0c879);
+    box-shadow: 0 0 18px rgba(75, 224, 149, 0.56);
+}
+
+.home-hero h1 span,
+.home-page-hero h1 span,
+body:not(.home-page) .hero h1 span,
+body:not(.home-page) .tagline {
+    background: linear-gradient(100deg, #f3d48f, #63dfa2 78%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+}
+
+.home-button-primary,
+body:not(.home-page) .primary-btn {
+    border: 1px solid rgba(240, 200, 121, 0.56);
+    background: linear-gradient(120deg, #08744a, #10a565 65%, #b88034);
+    box-shadow: 0 10px 28px rgba(8, 116, 74, 0.27), 0 0 22px rgba(218, 168, 79, 0.12), inset 0 1px rgba(255, 255, 255, 0.18);
+    color: #fffdf5;
+}
+
+.home-button-primary:hover,
+body:not(.home-page) .primary-btn:hover {
+    background: linear-gradient(120deg, #09915b, #21c47b 65%, #d5a34d);
+    box-shadow: 0 16px 36px rgba(13, 135, 85, 0.32), 0 0 30px rgba(226, 182, 98, 0.2), inset 0 1px rgba(255, 255, 255, 0.22);
+}
+
+.home-button-quiet {
+    border-color: rgba(223, 194, 137, 0.32);
+    background: rgba(11, 23, 16, 0.7);
+}
+
+.home-visual-center {
+    border-color: rgba(240, 200, 121, 0.4);
+    background: linear-gradient(145deg, rgba(11, 112, 70, 0.96), rgba(31, 57, 38, 0.97));
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.52), 0 0 48px rgba(37, 173, 105, 0.2), inset 0 1px rgba(255, 255, 255, 0.2);
+}
+
+.home-orbit {
+    border-color: rgba(91, 218, 151, 0.28);
+    box-shadow: 0 0 34px rgba(54, 209, 138, 0.1);
+}
+
+.home-orbit-inner {
+    border-color: rgba(240, 200, 121, 0.36);
+}
+
+.home-network-card {
+    border-color: rgba(222, 189, 121, 0.28);
+    background: linear-gradient(145deg, rgba(15, 41, 28, 0.96), rgba(34, 37, 25, 0.95));
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42), inset 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.home-network-icon,
+.home-network-icon-green,
+.home-network-icon-purple {
+    border-color: rgba(240, 200, 121, 0.28);
+    background: linear-gradient(145deg, rgba(21, 148, 88, 0.32), rgba(156, 112, 44, 0.3));
+    color: #f2d899;
+}
+
+.home-intro,
+.home-services,
+.home-opportunity-details,
+.home-overview,
+.home-process,
+.home-page .home-cities {
+    background:
+        radial-gradient(ellipse at 12% 4%, rgba(31, 119, 75, 0.15), transparent 35%),
+        radial-gradient(ellipse at 91% 24%, rgba(197, 149, 67, 0.1), transparent 38%),
+        linear-gradient(145deg, #08110d, #0b1711 58%, #101b13);
+}
+
+.home-section-kicker,
+.home-section-heading .home-section-kicker {
+    color: #e8c879;
+}
+
+.home-intro h2 span {
+    color: #54d695;
+}
+
+.home-overview-card,
+.home-process-card,
+.home-service-card,
+.home-page .home-city-grid .city-card {
+    border-color: rgba(181, 205, 153, 0.2);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(39, 139, 86, 0.2), transparent 43%),
+        linear-gradient(145deg, rgba(17, 34, 24, 0.98), rgba(17, 24, 18, 0.98));
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.34), inset 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.home-overview-card:hover,
+.home-process-card:hover,
+.home-service-card:hover,
+.home-page .home-city-grid .city-card:hover,
+.home-page .home-city-grid .city-card:focus-visible {
+    border-color: rgba(240, 200, 121, 0.68);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(39, 166, 102, 0.24), transparent 44%),
+        linear-gradient(145deg, #142b1d, #24251a);
+    box-shadow: 0 25px 52px rgba(0, 0, 0, 0.48), 0 0 30px rgba(42, 170, 104, 0.17);
+}
+
+.home-overview-link,
+.home-text-link,
+.home-service-card a,
+.home-page .home-city-grid .city-card span {
+    color: #e9c879;
+}
+
+.home-process-symbol,
+.home-service-icon,
+.home-process-symbol-green,
+.home-service-icon-green,
+.home-process-symbol-purple,
+.home-service-icon-purple,
+.home-service-icon-orange,
+.home-service-icon-blue {
+    border-color: rgba(233, 198, 127, 0.27);
+    background: linear-gradient(145deg, rgba(21, 143, 84, 0.28), rgba(154, 111, 44, 0.24));
+    color: #f1d594;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.09), 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.home-contact-section,
+.home-contact-panel,
+.home-contact-left {
+    background:
+        radial-gradient(ellipse at 86% 20%, rgba(27, 128, 79, 0.28), transparent 42%),
+        linear-gradient(125deg, #08110c, #142319 70%, #251f12);
+}
+
+.home-home-contact,
+.home-footer {
+    border-color: rgba(210, 178, 112, 0.2);
+    background:
+        radial-gradient(ellipse at 76% 18%, rgba(27, 116, 70, 0.2), transparent 38%),
+        linear-gradient(120deg, #070e0a, #101b13 62%, #17170f);
+}
+
+.home-office,
+.home-contact-item,
+.home-contact-note {
+    border-color: rgba(218, 190, 130, 0.24);
+}
+
+.home-footer-links a:hover,
+.home-page .home-footer-links a:hover {
+    color: var(--brand-gold);
+}
+
+.home-page .home-nav-links a:focus-visible,
+.home-page .home-footer-links a:focus-visible,
+.home-page .home-logo:focus-visible,
+.home-page .home-button:focus-visible,
+.home-page .home-overview-card:focus-visible,
+.home-page .home-contact-item:focus-visible,
+.home-page .home-service-card a:focus-visible,
+.home-page .home-process-card:focus-visible,
+.home-page .city-card:focus-visible,
+body:not(.home-page) a:focus-visible {
+    outline-color: var(--brand-gold);
+}
+
+body:not(.home-page) .services,
+body:not(.home-page) .cities-section,
+.city-mlm-section {
+    background:
+        radial-gradient(ellipse at 9% 5%, rgba(30, 121, 75, 0.17), transparent 34%),
+        radial-gradient(ellipse at 94% 16%, rgba(196, 146, 59, 0.1), transparent 38%),
+        linear-gradient(145deg, #08110d, #0b1711 62%, #111a12);
+}
+
+body:not(.home-page) .section-heading span {
+    color: var(--brand-gold);
+}
+
+body:not(.home-page) .section-heading h2 {
+    color: #f2f1e8;
+}
+
+body:not(.home-page) .section-heading p {
+    color: #bbc6ba;
+}
+
+body:not(.home-page) .service-card,
+.city-mlm-grid .service-card {
+    border-color: rgba(180, 203, 151, 0.2);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(33, 132, 81, 0.2), transparent 47%),
+        linear-gradient(145deg, #12231a, #171d16);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.37), inset 0 1px rgba(255, 255, 255, 0.06);
+}
+
+body:not(.home-page) .service-card h3 {
+    color: #efd18d;
+}
+
+body:not(.home-page) .service-card p {
+    color: #c1c9bd;
+}
+
+body:not(.home-page) .service-card:hover {
+    border-color: rgba(240, 200, 121, 0.66);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(34, 160, 97, 0.22), transparent 46%),
+        linear-gradient(145deg, #173322, #27251a);
+    box-shadow: 0 25px 48px rgba(0, 0, 0, 0.48), 0 0 28px rgba(41, 160, 98, 0.17);
+}
+
+.city-mlm-context {
+    border-color: rgba(193, 171, 117, 0.25);
+    border-left-color: var(--brand-gold);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(36, 132, 82, 0.19), transparent 45%),
+        linear-gradient(145deg, #13231a, #1d2118);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38), inset 0 1px rgba(255, 255, 255, 0.07);
+}
+
+.city-mlm-context h3 {
+    color: #f4e3b4;
+}
+
+.city-mlm-context p,
+.city-mlm-disclosure > p {
+    color: #c6cec1;
+}
+
+.city-mlm-disclosure {
+    border-color: rgba(193, 171, 117, 0.28);
+    background:
+        radial-gradient(ellipse at 90% 0%, rgba(174, 127, 49, 0.15), transparent 48%),
+        linear-gradient(135deg, #111e16, #201e14);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.34), inset 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.city-mlm-contact-link {
+    color: #eed18b;
+}
+
+body:not(.home-page) .contact {
+    background:
+        radial-gradient(ellipse at 76% 12%, rgba(31, 126, 78, 0.27), transparent 42%),
+        linear-gradient(125deg, #08100b, #142218 58%, #251f13);
+}
+
+body:not(.home-page) .footer {
+    border-top-color: rgba(210, 178, 112, 0.2);
+    background: #070e0a;
+}
+
+body:not(.home-page) .footer h3 {
+    color: #efd18d;
+}
+
+.home-page .home-city-grid .city-card::before {
+    border-color: rgba(222, 192, 129, 0.25);
+    background: linear-gradient(145deg, rgba(21, 143, 84, 0.3), rgba(135, 98, 39, 0.25));
+    color: var(--brand-gold);
+}
+
+.home-page .home-city-grid .city-card h3 {
+    color: #f0f0e5;
+}
+
+.home-page .home-city-grid .city-card p {
+    color: #bac6ba;
+}
+
+.home-page .home-city-grid .city-card span {
+    border-top-color: rgba(201, 188, 145, 0.16);
+}
+
+.home-page .home-city-grid .city-card:hover h3,
+.home-page .home-city-grid .city-card:focus-visible h3,
+.home-page .home-city-grid .city-card:hover span,
+.home-page .home-city-grid .city-card:focus-visible span {
+    color: #f3d893;
+}
+
+.home-page .home-city-grid .city-card:hover::before,
+.home-page .home-city-grid .city-card:focus-visible::before {
+    border-color: rgba(240, 200, 121, 0.58);
+    background: linear-gradient(145deg, #08794c, #bd8a3c);
+    color: #fffdf5;
+    box-shadow: 0 0 18px rgba(223, 174, 82, 0.26);
+}
+
+.home-page .home-city-grid .city-card:hover,
+.home-page .home-city-grid .city-card:focus-visible {
+    border-color: rgba(240, 200, 121, 0.7);
+    background:
+        radial-gradient(circle at 100% 0%, rgba(37, 156, 93, 0.28), transparent 44%),
+        linear-gradient(145deg, #183523, #191f15);
+    box-shadow: 0 23px 42px rgba(0, 0, 0, 0.4), 0 0 26px rgba(44, 154, 93, 0.17);
 }
