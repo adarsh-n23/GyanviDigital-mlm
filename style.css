@@ -3782,3 +3782,39 @@ body:not(.home-page) .footer h3 {
         linear-gradient(145deg, #183523, #191f15);
     box-shadow: 0 23px 42px rgba(0, 0, 0, 0.4), 0 0 26px rgba(44, 154, 93, 0.17);
 }
+
+.designer-credit {
+    color: #b7c2b9;
+    font-size: 12px;
+}
+
+.designer-credit a {
+    color: #f0c879;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 200ms ease, text-shadow 200ms ease;
+}
+
+.designer-credit a:hover,
+.designer-credit a:focus-visible {
+    color: #36d18a;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.home-footer-inner .designer-credit {
+    white-space: nowrap;
+}
+
+body:not(.home-page) .footer .designer-credit {
+    display: block;
+    margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+    .home-footer-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+}
